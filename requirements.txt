@@ -1,0 +1,14 @@
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+# AI / agent core
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+# Wikipedia access
+wikipedia
